@@ -1,0 +1,17 @@
+{
+  "proyecto": "BiCasso",
+  "puerto_serial": "COM3",
+  "baudrate": 115200,
+  "recuadro_dibujo_px": {
+    "ancho": 500,
+    "alto": 500
+  },
+  "servomotores": [
+    "base",
+    "hombro",
+    "codo",
+    "muneca_pitch",
+    "muneca_roll",
+    "portalapiz"
+  ]
+}

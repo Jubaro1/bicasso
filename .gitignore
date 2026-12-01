@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Arduino / PlatformIO
+.pio/
+*.hex
+*.elf
+*.bin
+
+# CAD / Impresión 3D temporales
+*.gcode
+*.3mf.bak
+*.stl.bak
+*.scad~
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

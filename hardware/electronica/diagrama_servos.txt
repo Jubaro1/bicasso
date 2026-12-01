@@ -1,0 +1,9 @@
+[PC - BiCasso Canvas] --USB Serial (115200 bps)--> [Microcontrolador]
+                                                      ├── D3  -> S1 (Base)
+                                                      ├── D5  -> S2 (Hombro)
+                                                      ├── D6  -> S3 (Codo)
+                                                      ├── D9  -> S4 (Muneca Pitch)
+                                                      ├── D10 -> S5 (Muneca Roll)
+                                                      └── D11 -> S6 (Portalapiz)
+
+[Fuente Externa 5V-6V 5A] ---> VCC / GND de los 6 servomotores (GND comun con placa)
